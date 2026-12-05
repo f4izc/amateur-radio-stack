@@ -1,60 +1,60 @@
 {
   "adswill/OnAir": {
-    "tag": "v4.9",
-    "url": "https://github.com/adswill/OnAir/releases/tag/v4.9",
-    "date": "2026-12-01T03:47:43Z",
+    "tag": "v5.0",
+    "url": "https://github.com/adswill/OnAir/releases/tag/v5.0",
+    "date": "2026-12-04T05:08:39Z",
     "assets": [
       {
-        "name": "OnAir-4.9-android.apk",
-        "url": "https://github.com/adswill/OnAir/releases/download/v4.9/OnAir-4.9-android.apk"
+        "name": "OnAir-5.0-android.apk",
+        "url": "https://github.com/adswill/OnAir/releases/download/v5.0/OnAir-5.0-android.apk"
       },
       {
-        "name": "onair-4.9-linux-aarch64-portable.tar.gz",
-        "url": "https://github.com/adswill/OnAir/releases/download/v4.9/onair-4.9-linux-aarch64-portable.tar.gz"
+        "name": "onair-5.0-linux-aarch64-portable.tar.gz",
+        "url": "https://github.com/adswill/OnAir/releases/download/v5.0/onair-5.0-linux-aarch64-portable.tar.gz"
       },
       {
-        "name": "OnAir-4.9-linux-aarch64.AppImage",
-        "url": "https://github.com/adswill/OnAir/releases/download/v4.9/OnAir-4.9-linux-aarch64.AppImage"
+        "name": "OnAir-5.0-linux-aarch64.AppImage",
+        "url": "https://github.com/adswill/OnAir/releases/download/v5.0/OnAir-5.0-linux-aarch64.AppImage"
       },
       {
-        "name": "onair-4.9-linux-x86_64-portable.tar.gz",
-        "url": "https://github.com/adswill/OnAir/releases/download/v4.9/onair-4.9-linux-x86_64-portable.tar.gz"
+        "name": "onair-5.0-linux-x86_64-portable.tar.gz",
+        "url": "https://github.com/adswill/OnAir/releases/download/v5.0/onair-5.0-linux-x86_64-portable.tar.gz"
       },
       {
-        "name": "OnAir-4.9-linux-x86_64.AppImage",
-        "url": "https://github.com/adswill/OnAir/releases/download/v4.9/OnAir-4.9-linux-x86_64.AppImage"
+        "name": "OnAir-5.0-linux-x86_64.AppImage",
+        "url": "https://github.com/adswill/OnAir/releases/download/v5.0/OnAir-5.0-linux-x86_64.AppImage"
       },
       {
-        "name": "OnAir-4.9-macos-arm64.dmg",
-        "url": "https://github.com/adswill/OnAir/releases/download/v4.9/OnAir-4.9-macos-arm64.dmg"
+        "name": "OnAir-5.0-macos-arm64.dmg",
+        "url": "https://github.com/adswill/OnAir/releases/download/v5.0/OnAir-5.0-macos-arm64.dmg"
       },
       {
-        "name": "OnAir-4.9-macos-x86_64.dmg",
-        "url": "https://github.com/adswill/OnAir/releases/download/v4.9/OnAir-4.9-macos-x86_64.dmg"
+        "name": "OnAir-5.0-macos-x86_64.dmg",
+        "url": "https://github.com/adswill/OnAir/releases/download/v5.0/OnAir-5.0-macos-x86_64.dmg"
       },
       {
-        "name": "OnAir-4.9-raspberrypi-arm64.img.xz",
-        "url": "https://github.com/adswill/OnAir/releases/download/v4.9/OnAir-4.9-raspberrypi-arm64.img.xz"
+        "name": "OnAir-5.0-raspberrypi-arm64.img.xz",
+        "url": "https://github.com/adswill/OnAir/releases/download/v5.0/OnAir-5.0-raspberrypi-arm64.img.xz"
       },
       {
-        "name": "OnAir-4.9-windows-x64-setup.exe",
-        "url": "https://github.com/adswill/OnAir/releases/download/v4.9/OnAir-4.9-windows-x64-setup.exe"
+        "name": "OnAir-5.0-windows-x64-setup.exe",
+        "url": "https://github.com/adswill/OnAir/releases/download/v5.0/OnAir-5.0-windows-x64-setup.exe"
       },
       {
-        "name": "OnAir-4.9-windows-x64.zip",
-        "url": "https://github.com/adswill/OnAir/releases/download/v4.9/OnAir-4.9-windows-x64.zip"
+        "name": "OnAir-5.0-windows-x64.zip",
+        "url": "https://github.com/adswill/OnAir/releases/download/v5.0/OnAir-5.0-windows-x64.zip"
       },
       {
-        "name": "onair_4.9_amd64.deb",
-        "url": "https://github.com/adswill/OnAir/releases/download/v4.9/onair_4.9_amd64.deb"
+        "name": "onair_5.0_amd64.deb",
+        "url": "https://github.com/adswill/OnAir/releases/download/v5.0/onair_5.0_amd64.deb"
       },
       {
-        "name": "onair_4.9_arm64.deb",
-        "url": "https://github.com/adswill/OnAir/releases/download/v4.9/onair_4.9_arm64.deb"
+        "name": "onair_5.0_arm64.deb",
+        "url": "https://github.com/adswill/OnAir/releases/download/v5.0/onair_5.0_arm64.deb"
       },
       {
         "name": "SHA256SUMS",
-        "url": "https://github.com/adswill/OnAir/releases/download/v4.9/SHA256SUMS"
+        "url": "https://github.com/adswill/OnAir/releases/download/v5.0/SHA256SUMS"
       }
     ]
   },
@@ -208,5 +208,5 @@
     "date": "2026-11-07T08:26:53Z",
     "assets": []
   },
-  "_updated": "2026-12-04"
+  "_updated": "2026-12-05"
 }
