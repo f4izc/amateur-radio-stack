@@ -1,56 +1,56 @@
 {
   "adswill/OnAir": {
-    "tag": "v5.4",
-    "url": "https://github.com/adswill/OnAir-SDR/releases/tag/v5.4",
-    "date": "2026-12-21T05:32:09Z",
+    "tag": "v5.5",
+    "url": "https://github.com/adswill/OnAir-SDR/releases/tag/v5.5",
+    "date": "2026-12-21T19:22:59Z",
     "assets": [
       {
-        "name": "OnAir-5.4-android.apk",
-        "url": "https://github.com/adswill/OnAir-SDR/releases/download/v5.4/OnAir-5.4-android.apk"
+        "name": "OnAir-5.5-android.apk",
+        "url": "https://github.com/adswill/OnAir-SDR/releases/download/v5.5/OnAir-5.5-android.apk"
       },
       {
-        "name": "onair-5.4-linux-aarch64-portable.tar.gz",
-        "url": "https://github.com/adswill/OnAir-SDR/releases/download/v5.4/onair-5.4-linux-aarch64-portable.tar.gz"
+        "name": "onair-5.5-linux-aarch64-portable.tar.gz",
+        "url": "https://github.com/adswill/OnAir-SDR/releases/download/v5.5/onair-5.5-linux-aarch64-portable.tar.gz"
       },
       {
-        "name": "OnAir-5.4-linux-aarch64.AppImage",
-        "url": "https://github.com/adswill/OnAir-SDR/releases/download/v5.4/OnAir-5.4-linux-aarch64.AppImage"
+        "name": "OnAir-5.5-linux-aarch64.AppImage",
+        "url": "https://github.com/adswill/OnAir-SDR/releases/download/v5.5/OnAir-5.5-linux-aarch64.AppImage"
       },
       {
-        "name": "onair-5.4-linux-x86_64-portable.tar.gz",
-        "url": "https://github.com/adswill/OnAir-SDR/releases/download/v5.4/onair-5.4-linux-x86_64-portable.tar.gz"
+        "name": "onair-5.5-linux-x86_64-portable.tar.gz",
+        "url": "https://github.com/adswill/OnAir-SDR/releases/download/v5.5/onair-5.5-linux-x86_64-portable.tar.gz"
       },
       {
-        "name": "OnAir-5.4-linux-x86_64.AppImage",
-        "url": "https://github.com/adswill/OnAir-SDR/releases/download/v5.4/OnAir-5.4-linux-x86_64.AppImage"
+        "name": "OnAir-5.5-linux-x86_64.AppImage",
+        "url": "https://github.com/adswill/OnAir-SDR/releases/download/v5.5/OnAir-5.5-linux-x86_64.AppImage"
       },
       {
-        "name": "OnAir-5.4-macos-arm64.dmg",
-        "url": "https://github.com/adswill/OnAir-SDR/releases/download/v5.4/OnAir-5.4-macos-arm64.dmg"
+        "name": "OnAir-5.5-macos-arm64.dmg",
+        "url": "https://github.com/adswill/OnAir-SDR/releases/download/v5.5/OnAir-5.5-macos-arm64.dmg"
       },
       {
-        "name": "OnAir-5.4-macos-x86_64.dmg",
-        "url": "https://github.com/adswill/OnAir-SDR/releases/download/v5.4/OnAir-5.4-macos-x86_64.dmg"
+        "name": "OnAir-5.5-macos-x86_64.dmg",
+        "url": "https://github.com/adswill/OnAir-SDR/releases/download/v5.5/OnAir-5.5-macos-x86_64.dmg"
       },
       {
-        "name": "OnAir-5.4-windows-x64-setup.exe",
-        "url": "https://github.com/adswill/OnAir-SDR/releases/download/v5.4/OnAir-5.4-windows-x64-setup.exe"
+        "name": "OnAir-5.5-windows-x64-setup.exe",
+        "url": "https://github.com/adswill/OnAir-SDR/releases/download/v5.5/OnAir-5.5-windows-x64-setup.exe"
       },
       {
-        "name": "OnAir-5.4-windows-x64.zip",
-        "url": "https://github.com/adswill/OnAir-SDR/releases/download/v5.4/OnAir-5.4-windows-x64.zip"
+        "name": "OnAir-5.5-windows-x64.zip",
+        "url": "https://github.com/adswill/OnAir-SDR/releases/download/v5.5/OnAir-5.5-windows-x64.zip"
       },
       {
-        "name": "onair_5.4_amd64.deb",
-        "url": "https://github.com/adswill/OnAir-SDR/releases/download/v5.4/onair_5.4_amd64.deb"
+        "name": "onair_5.5_amd64.deb",
+        "url": "https://github.com/adswill/OnAir-SDR/releases/download/v5.5/onair_5.5_amd64.deb"
       },
       {
-        "name": "onair_5.4_arm64.deb",
-        "url": "https://github.com/adswill/OnAir-SDR/releases/download/v5.4/onair_5.4_arm64.deb"
+        "name": "onair_5.5_arm64.deb",
+        "url": "https://github.com/adswill/OnAir-SDR/releases/download/v5.5/onair_5.5_arm64.deb"
       },
       {
         "name": "SHA256SUMS",
-        "url": "https://github.com/adswill/OnAir-SDR/releases/download/v5.4/SHA256SUMS"
+        "url": "https://github.com/adswill/OnAir-SDR/releases/download/v5.5/SHA256SUMS"
       }
     ]
   },
@@ -98,29 +98,33 @@
     ]
   },
   "freedv/freedv-gui": {
-    "tag": "v2.4.1",
-    "url": "https://github.com/freedv/freedv-gui/releases/tag/v2.4.1",
-    "date": "2026-10-31T00:59:38Z",
+    "tag": "v3.0.0",
+    "url": "https://github.com/freedv/freedv-gui/releases/tag/v3.0.0",
+    "date": "2026-12-22T02:27:33Z",
     "assets": [
       {
-        "name": "FreeDV-2.4.1-aarch64.AppImage",
-        "url": "https://github.com/freedv/freedv-gui/releases/download/v2.4.1/FreeDV-2.4.1-aarch64.AppImage"
+        "name": "FreeDV-3.0.0-aarch64.AppImage",
+        "url": "https://github.com/freedv/freedv-gui/releases/download/v3.0.0/FreeDV-3.0.0-aarch64.AppImage"
       },
       {
-        "name": "FreeDV-2.4.1-windows-aarch64.exe",
-        "url": "https://github.com/freedv/freedv-gui/releases/download/v2.4.1/FreeDV-2.4.1-windows-aarch64.exe"
+        "name": "FreeDV-3.0.0-windows-aarch64.exe",
+        "url": "https://github.com/freedv/freedv-gui/releases/download/v3.0.0/FreeDV-3.0.0-windows-aarch64.exe"
       },
       {
-        "name": "FreeDV-2.4.1-windows-x86_64.exe",
-        "url": "https://github.com/freedv/freedv-gui/releases/download/v2.4.1/FreeDV-2.4.1-windows-x86_64.exe"
+        "name": "FreeDV-3.0.0-windows-x86_64.exe",
+        "url": "https://github.com/freedv/freedv-gui/releases/download/v3.0.0/FreeDV-3.0.0-windows-x86_64.exe"
       },
       {
-        "name": "FreeDV-2.4.1-x86_64.AppImage",
-        "url": "https://github.com/freedv/freedv-gui/releases/download/v2.4.1/FreeDV-2.4.1-x86_64.AppImage"
+        "name": "FreeDV-3.0.0-x86_64.AppImage",
+        "url": "https://github.com/freedv/freedv-gui/releases/download/v3.0.0/FreeDV-3.0.0-x86_64.AppImage"
       },
       {
-        "name": "FreeDV-2.4.1.dmg",
-        "url": "https://github.com/freedv/freedv-gui/releases/download/v2.4.1/FreeDV-2.4.1.dmg"
+        "name": "FreeDV-3.0.0.dmg",
+        "url": "https://github.com/freedv/freedv-gui/releases/download/v3.0.0/FreeDV-3.0.0.dmg"
+      },
+      {
+        "name": "freedv-3.0.0.tar.gz",
+        "url": "https://github.com/freedv/freedv-gui/releases/download/v3.0.0/freedv-3.0.0.tar.gz"
       }
     ]
   },
@@ -200,5 +204,5 @@
     "date": "2026-12-07T19:36:28Z",
     "assets": []
   },
-  "_updated": "2026-12-21"
+  "_updated": "2026-12-22"
 }
