@@ -140,61 +140,61 @@
     ]
   },
   "wavelog/WaveLogGate": {
-    "tag": "v2.2.3",
-    "url": "https://github.com/wavelog/WaveLogGate/releases/tag/v2.2.3",
-    "date": "2026-11-07T16:51:05Z",
+    "tag": "v2.2.4",
+    "url": "https://github.com/wavelog/WaveLogGate/releases/tag/v2.2.4",
+    "date": "2026-12-27T07:58:20Z",
     "assets": [
       {
-        "name": "wavelog-gate-2.2.3-webkit4.0.aarch64.rpm",
-        "url": "https://github.com/wavelog/WaveLogGate/releases/download/v2.2.3/wavelog-gate-2.2.3-webkit4.0.aarch64.rpm"
+        "name": "wavelog-gate-2.2.4-webkit4.0.aarch64.rpm",
+        "url": "https://github.com/wavelog/WaveLogGate/releases/download/v2.2.4/wavelog-gate-2.2.4-webkit4.0.aarch64.rpm"
       },
       {
-        "name": "wavelog-gate-2.2.3-webkit4.0.x86_64.rpm",
-        "url": "https://github.com/wavelog/WaveLogGate/releases/download/v2.2.3/wavelog-gate-2.2.3-webkit4.0.x86_64.rpm"
+        "name": "wavelog-gate-2.2.4-webkit4.0.x86_64.rpm",
+        "url": "https://github.com/wavelog/WaveLogGate/releases/download/v2.2.4/wavelog-gate-2.2.4-webkit4.0.x86_64.rpm"
       },
       {
-        "name": "wavelog-gate-2.2.3-webkit4.1.aarch64.rpm",
-        "url": "https://github.com/wavelog/WaveLogGate/releases/download/v2.2.3/wavelog-gate-2.2.3-webkit4.1.aarch64.rpm"
+        "name": "wavelog-gate-2.2.4-webkit4.1.aarch64.rpm",
+        "url": "https://github.com/wavelog/WaveLogGate/releases/download/v2.2.4/wavelog-gate-2.2.4-webkit4.1.aarch64.rpm"
       },
       {
-        "name": "wavelog-gate-2.2.3-webkit4.1.x86_64.rpm",
-        "url": "https://github.com/wavelog/WaveLogGate/releases/download/v2.2.3/wavelog-gate-2.2.3-webkit4.1.x86_64.rpm"
+        "name": "wavelog-gate-2.2.4-webkit4.1.x86_64.rpm",
+        "url": "https://github.com/wavelog/WaveLogGate/releases/download/v2.2.4/wavelog-gate-2.2.4-webkit4.1.x86_64.rpm"
       },
       {
-        "name": "wavelog-gate_2.2.3_webkit4.0_amd64.deb",
-        "url": "https://github.com/wavelog/WaveLogGate/releases/download/v2.2.3/wavelog-gate_2.2.3_webkit4.0_amd64.deb"
+        "name": "wavelog-gate_2.2.4_webkit4.0_amd64.deb",
+        "url": "https://github.com/wavelog/WaveLogGate/releases/download/v2.2.4/wavelog-gate_2.2.4_webkit4.0_amd64.deb"
       },
       {
-        "name": "wavelog-gate_2.2.3_webkit4.0_arm64.deb",
-        "url": "https://github.com/wavelog/WaveLogGate/releases/download/v2.2.3/wavelog-gate_2.2.3_webkit4.0_arm64.deb"
+        "name": "wavelog-gate_2.2.4_webkit4.0_arm64.deb",
+        "url": "https://github.com/wavelog/WaveLogGate/releases/download/v2.2.4/wavelog-gate_2.2.4_webkit4.0_arm64.deb"
       },
       {
-        "name": "wavelog-gate_2.2.3_webkit4.1_amd64.deb",
-        "url": "https://github.com/wavelog/WaveLogGate/releases/download/v2.2.3/wavelog-gate_2.2.3_webkit4.1_amd64.deb"
+        "name": "wavelog-gate_2.2.4_webkit4.1_amd64.deb",
+        "url": "https://github.com/wavelog/WaveLogGate/releases/download/v2.2.4/wavelog-gate_2.2.4_webkit4.1_amd64.deb"
       },
       {
-        "name": "wavelog-gate_2.2.3_webkit4.1_arm64.deb",
-        "url": "https://github.com/wavelog/WaveLogGate/releases/download/v2.2.3/wavelog-gate_2.2.3_webkit4.1_arm64.deb"
+        "name": "wavelog-gate_2.2.4_webkit4.1_arm64.deb",
+        "url": "https://github.com/wavelog/WaveLogGate/releases/download/v2.2.4/wavelog-gate_2.2.4_webkit4.1_arm64.deb"
       },
       {
         "name": "WavelogGate-darwin-amd64.dmg",
-        "url": "https://github.com/wavelog/WaveLogGate/releases/download/v2.2.3/WavelogGate-darwin-amd64.dmg"
+        "url": "https://github.com/wavelog/WaveLogGate/releases/download/v2.2.4/WavelogGate-darwin-amd64.dmg"
       },
       {
         "name": "WavelogGate-darwin-arm64.dmg",
-        "url": "https://github.com/wavelog/WaveLogGate/releases/download/v2.2.3/WavelogGate-darwin-arm64.dmg"
+        "url": "https://github.com/wavelog/WaveLogGate/releases/download/v2.2.4/WavelogGate-darwin-arm64.dmg"
       },
       {
         "name": "WavelogGate-windows-amd64-x64.exe",
-        "url": "https://github.com/wavelog/WaveLogGate/releases/download/v2.2.3/WavelogGate-windows-amd64-x64.exe"
+        "url": "https://github.com/wavelog/WaveLogGate/releases/download/v2.2.4/WavelogGate-windows-amd64-x64.exe"
       },
       {
         "name": "WavelogGate-windows-arm64.exe",
-        "url": "https://github.com/wavelog/WaveLogGate/releases/download/v2.2.3/WavelogGate-windows-arm64.exe"
+        "url": "https://github.com/wavelog/WaveLogGate/releases/download/v2.2.4/WavelogGate-windows-arm64.exe"
       },
       {
         "name": "WavelogGate-windows-i386-x86.exe",
-        "url": "https://github.com/wavelog/WaveLogGate/releases/download/v2.2.3/WavelogGate-windows-i386-x86.exe"
+        "url": "https://github.com/wavelog/WaveLogGate/releases/download/v2.2.4/WavelogGate-windows-i386-x86.exe"
       }
     ]
   },
@@ -204,5 +204,5 @@
     "date": "2026-12-24T09:28:21Z",
     "assets": []
   },
-  "_updated": "2026-12-26"
+  "_updated": "2026-12-27"
 }
