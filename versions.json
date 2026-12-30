@@ -1,56 +1,56 @@
 {
   "adswill/OnAir": {
-    "tag": "v5.7",
-    "url": "https://github.com/adswill/OnAir-SDR/releases/tag/v5.7",
-    "date": "2026-12-23T18:04:57Z",
+    "tag": "v5.8",
+    "url": "https://github.com/adswill/OnAir-SDR/releases/tag/v5.8",
+    "date": "2026-12-29T13:44:21Z",
     "assets": [
       {
-        "name": "OnAir-5.7-android.apk",
-        "url": "https://github.com/adswill/OnAir-SDR/releases/download/v5.7/OnAir-5.7-android.apk"
+        "name": "OnAir-5.8-android.apk",
+        "url": "https://github.com/adswill/OnAir-SDR/releases/download/v5.8/OnAir-5.8-android.apk"
       },
       {
-        "name": "onair-5.7-linux-aarch64-portable.tar.gz",
-        "url": "https://github.com/adswill/OnAir-SDR/releases/download/v5.7/onair-5.7-linux-aarch64-portable.tar.gz"
+        "name": "onair-5.8-linux-aarch64-portable.tar.gz",
+        "url": "https://github.com/adswill/OnAir-SDR/releases/download/v5.8/onair-5.8-linux-aarch64-portable.tar.gz"
       },
       {
-        "name": "OnAir-5.7-linux-aarch64.AppImage",
-        "url": "https://github.com/adswill/OnAir-SDR/releases/download/v5.7/OnAir-5.7-linux-aarch64.AppImage"
+        "name": "OnAir-5.8-linux-aarch64.AppImage",
+        "url": "https://github.com/adswill/OnAir-SDR/releases/download/v5.8/OnAir-5.8-linux-aarch64.AppImage"
       },
       {
-        "name": "onair-5.7-linux-x86_64-portable.tar.gz",
-        "url": "https://github.com/adswill/OnAir-SDR/releases/download/v5.7/onair-5.7-linux-x86_64-portable.tar.gz"
+        "name": "onair-5.8-linux-x86_64-portable.tar.gz",
+        "url": "https://github.com/adswill/OnAir-SDR/releases/download/v5.8/onair-5.8-linux-x86_64-portable.tar.gz"
       },
       {
-        "name": "OnAir-5.7-linux-x86_64.AppImage",
-        "url": "https://github.com/adswill/OnAir-SDR/releases/download/v5.7/OnAir-5.7-linux-x86_64.AppImage"
+        "name": "OnAir-5.8-linux-x86_64.AppImage",
+        "url": "https://github.com/adswill/OnAir-SDR/releases/download/v5.8/OnAir-5.8-linux-x86_64.AppImage"
       },
       {
-        "name": "OnAir-5.7-macos-arm64.dmg",
-        "url": "https://github.com/adswill/OnAir-SDR/releases/download/v5.7/OnAir-5.7-macos-arm64.dmg"
+        "name": "OnAir-5.8-macos-arm64.dmg",
+        "url": "https://github.com/adswill/OnAir-SDR/releases/download/v5.8/OnAir-5.8-macos-arm64.dmg"
       },
       {
-        "name": "OnAir-5.7-macos-x86_64.dmg",
-        "url": "https://github.com/adswill/OnAir-SDR/releases/download/v5.7/OnAir-5.7-macos-x86_64.dmg"
+        "name": "OnAir-5.8-macos-x86_64.dmg",
+        "url": "https://github.com/adswill/OnAir-SDR/releases/download/v5.8/OnAir-5.8-macos-x86_64.dmg"
       },
       {
-        "name": "OnAir-5.7-windows-x64-setup.exe",
-        "url": "https://github.com/adswill/OnAir-SDR/releases/download/v5.7/OnAir-5.7-windows-x64-setup.exe"
+        "name": "OnAir-5.8-windows-x64-setup.exe",
+        "url": "https://github.com/adswill/OnAir-SDR/releases/download/v5.8/OnAir-5.8-windows-x64-setup.exe"
       },
       {
-        "name": "OnAir-5.7-windows-x64.zip",
-        "url": "https://github.com/adswill/OnAir-SDR/releases/download/v5.7/OnAir-5.7-windows-x64.zip"
+        "name": "OnAir-5.8-windows-x64.zip",
+        "url": "https://github.com/adswill/OnAir-SDR/releases/download/v5.8/OnAir-5.8-windows-x64.zip"
       },
       {
-        "name": "onair_5.7_amd64.deb",
-        "url": "https://github.com/adswill/OnAir-SDR/releases/download/v5.7/onair_5.7_amd64.deb"
+        "name": "onair_5.8_amd64.deb",
+        "url": "https://github.com/adswill/OnAir-SDR/releases/download/v5.8/onair_5.8_amd64.deb"
       },
       {
-        "name": "onair_5.7_arm64.deb",
-        "url": "https://github.com/adswill/OnAir-SDR/releases/download/v5.7/onair_5.7_arm64.deb"
+        "name": "onair_5.8_arm64.deb",
+        "url": "https://github.com/adswill/OnAir-SDR/releases/download/v5.8/onair_5.8_arm64.deb"
       },
       {
         "name": "SHA256SUMS",
-        "url": "https://github.com/adswill/OnAir-SDR/releases/download/v5.7/SHA256SUMS"
+        "url": "https://github.com/adswill/OnAir-SDR/releases/download/v5.8/SHA256SUMS"
       }
     ]
   },
@@ -204,5 +204,5 @@
     "date": "2026-12-24T09:28:21Z",
     "assets": []
   },
-  "_updated": "2026-12-29"
+  "_updated": "2026-12-30"
 }
