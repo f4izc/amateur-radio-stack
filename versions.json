@@ -199,10 +199,10 @@
     ]
   },
   "wavelog/wavelog": {
-    "tag": "3.2.7",
-    "url": "https://github.com/wavelog/wavelog/releases/tag/3.2.7",
-    "date": "2026-12-24T09:28:21Z",
+    "tag": "3.2.8",
+    "url": "https://github.com/wavelog/wavelog/releases/tag/3.2.8",
+    "date": "2026-12-31T13:41:11Z",
     "assets": []
   },
-  "_updated": "2026-12-31"
+  "_updated": "2027-01-01"
 }
